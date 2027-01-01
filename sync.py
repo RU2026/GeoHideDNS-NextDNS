@@ -18,7 +18,6 @@ HEADERS = {
 }
 
 BLOCKS = {
-    "# Supercell",
     "# Google Gemini AI",
     "# ChatGPT (OpenAI) AI"
 }
